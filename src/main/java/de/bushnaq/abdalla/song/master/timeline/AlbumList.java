@@ -284,6 +284,14 @@ public class AlbumList extends ArrayList<Album> {
 						"https://abdalla.bushnaq.de/wp/home/09-shards-of-music/09-shards-of-music-2021/39-thank-you-for-being-you/"));
 //				album.add(new Song(album, "39-Thank you for being you", new GregorianCalendar(2021, Calendar.MARCH, 27), "http://abdalla.bushnaq.de/index.php?id=258"));
 			}
+			{
+				// 09-Shards of Music 2026
+				// working titles
+				Album album = new Album("09-Shards of Music", "2026", "https://abdalla.bushnaq.de/wp/home/09-shards-of-music/09-shards-of-music-2026/", true, true);
+				add(album);
+				album.add(new Song(album, "40-New Project 2", new GregorianCalendar(2026, Calendar.MARCH, 1), "https://abdalla.bushnaq.de/wp/home/09-shards-of-music/09-shards-of-music-2026/40-new-project-2/"));
+				album.add(new Song(album, "41-New Project 3", new GregorianCalendar(2026, Calendar.MARCH, 1), "https://abdalla.bushnaq.de/wp/home/09-shards-of-music/09-shards-of-music-2026/41-new-project-3/"));
+			}
 		}
 		{
 			// 08-on the road
