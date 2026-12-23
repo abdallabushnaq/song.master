@@ -28,21 +28,30 @@ public class AlbumList extends ArrayList<Album> {
 
 	public AlbumList() {
 		{
+			// 13-Celestial
+			Album album = new Album("13-Celestial", "https://abdalla.bushnaq.de/wp/home/13-celestial/", true, true);
+			add(album);
+			album.add(new Song(album, "01-Sol", Genre.ELECTRONIC, new GregorianCalendar(2026, Calendar.SEPTEMBER, 5), new GregorianCalendar(2026, Calendar.DECEMBER, 21),
+					"https://abdalla.bushnaq.de/wp/home/13-celestial/01-sol/"));
+			album.add(new Song(album, "02-Tomorrow never dies", Genre.POP, new GregorianCalendar(2023, Calendar.OCTOBER, 22), new GregorianCalendar(2026, Calendar.DECEMBER, 22),
+					"https://abdalla.bushnaq.de/wp/home/13-celestial/tomorrow-never-dies/"));
+		}
+		{
 			// 12-Vox Machina
 			Album album = new Album("12-Vox Machina", "https://abdalla.bushnaq.de/wp/home/12-vox-machina/", true, true);
 			add(album);
 			album.add(new Song(album, "01-Hold my hand in silence", Genre.POP, new GregorianCalendar(2022, Calendar.NOVEMBER, 30), new GregorianCalendar(2022, Calendar.DECEMBER, 13),
 					"https://abdalla.bushnaq.de/wp/home/12-vox-machina/01-hold-my-hand-in-silence/"));
 			album.add(new Song(album, "02-The soul door", Genre.POP, new GregorianCalendar(2022, Calendar.NOVEMBER, 27), new GregorianCalendar(2022, Calendar.DECEMBER, 19),
-					"https://abdalla.bushnaq.de/wp/home/12-vox-machina/02-the-soul-door/"));
+					"https://abdalla.bushnaq.de/wp/home/12-vox-machina/02-the-soul-door-2/"));
 			album.add(new Song(album, "03-I shut down", Genre.POP, new GregorianCalendar(2022, Calendar.NOVEMBER, 23), new GregorianCalendar(2023, Calendar.DECEMBER, 17),
-					"https://abdalla.bushnaq.de/wp/home/12-vox-machina/03-I-shut-down/"));
+					"https://abdalla.bushnaq.de/wp/home/12-vox-machina/03-i-shut-down/"));
 			album.add(new Song(album, "04-it was love", Genre.POP, new GregorianCalendar(2022, Calendar.NOVEMBER, 4), new GregorianCalendar(2023, Calendar.JANUARY, 1),
 					"https://abdalla.bushnaq.de/wp/home/12-vox-machina/04-it-was-love/"));
 			album.add(new Song(album, "05-when I grew up", Genre.POP, new GregorianCalendar(2022, Calendar.NOVEMBER, 5), new GregorianCalendar(2023, Calendar.JANUARY, 1),
 					"https://abdalla.bushnaq.de/wp/home/12-vox-machina/05-when-i-grew-up/"));
 			album.add(new Song(album, "06-the lad and his thorny rose", Genre.POP, new GregorianCalendar(1998, Calendar.JUNE, 20), new GregorianCalendar(2023, Calendar.FEBRUARY, 25),
-					"https://abdalla.bushnaq.de/wp/home/12-vox-machina/06-the_lad_and_his_thorny_rose/"));
+					"https://abdalla.bushnaq.de/wp/home/12-vox-machina/06-the-lad-and-his-thorny-rose/"));
 		}
 		{
 			// 11-Pandemus
@@ -62,6 +71,10 @@ public class AlbumList extends ArrayList<Album> {
 					"https://abdalla.bushnaq.de/wp/home/11-pandemus/06-snow-at-christmas/"));
 			album.add(new Song(album, "07-washing day", Genre.CLASSICAL, new GregorianCalendar(2021, Calendar.SEPTEMBER,9 ), new GregorianCalendar(2023, Calendar.DECEMBER, 30),
 					"https://abdalla.bushnaq.de/wp/home/11-pandemus/07-washing-day/"));
+			album.add(new Song(album, "08-the day I got my first bike", Genre.CLASSICAL, new GregorianCalendar(2021, Calendar.DECEMBER, 29), new GregorianCalendar(2024, Calendar.AUGUST, 20),
+					"https://abdalla.bushnaq.de/wp/home/11-pandemus/08-the-day-i-got-my-first-bike/"));
+			album.add(new Song(album, "09-the industrial revolution", Genre.CLASSICAL, new GregorianCalendar(2019, Calendar.AUGUST, 26), new GregorianCalendar(2024, Calendar.AUGUST, 21),
+					"https://abdalla.bushnaq.de/wp/home/11-pandemus/09-the_industrial_revolution/"));
 		}
 		{
 			// 10-The Vast
@@ -169,7 +182,7 @@ public class AlbumList extends ArrayList<Album> {
 				album.add(new Song(album, "04-Every evening when I put you to bed", new GregorianCalendar(2019, Calendar.JUNE, 3),
 						"https://abdalla.bushnaq.de/wp/home/09-shards-of-music/09-shards-of-music-2019/04-every-evening-when-i-put-you-to-bed/"));
 //				album.add(new Song(album, "04-Every evening when I put you to bed", new GregorianCalendar(2019, Calendar.JUNE, 3), "http://abdalla.bushnaq.de/index.php?id=223"));
-				album.add(new Song(album, "05-The Russian doll", new GregorianCalendar(2019, Calendar.AUGUST, 4), "https://abdalla.bushnaq.de/wp/home/09-shards-of-music/09-shards-of-music-2019/05-the-russian-doll/4"));
+				album.add(new Song(album, "05-The Russian doll", new GregorianCalendar(2019, Calendar.AUGUST, 4), "https://abdalla.bushnaq.de/wp/home/09-shards-of-music/09-shards-of-music-2019/05-the-russian-doll/"));
 //				album.add(new Song(album, "05-The Russian doll", new GregorianCalendar(2019, Calendar.AUGUST, 4), "http://abdalla.bushnaq.de/index.php?id=224"));
 				album.add(new Song(album, "06-Dancing in the  attic", new GregorianCalendar(2019, Calendar.SEPTEMBER, 26),
 						"https://abdalla.bushnaq.de/wp/home/09-shards-of-music/09-shards-of-music-2019/06-dancing-in-the-attic/"));
@@ -455,44 +468,44 @@ public class AlbumList extends ArrayList<Album> {
 		}
 		{
 			// 03-Toyshop
-			Album album = new Album("03-Toyshop", "https://abdalla.bushnaq.de/wp/home/03-toyshop-2/", true, true);
+			Album album = new Album("03-Toyshop", "https://abdalla.bushnaq.de/wp/home/03-toyshop/", true, true);
 //			Album album = new Album("03-Toyshop", "http://abdalla.bushnaq.de/index.php?id=11", true, true);
 			add(album);
 			// ToyShop 29.5.2003 - 20.8.2006
 			album.add(new Song(album, "01-ToyShop", Genre.INSTRUMENTAL_POP, new GregorianCalendar(2003, Calendar.MAY, 29), new GregorianCalendar(2006, Calendar.AUGUST, 10),
-					"https://abdalla.bushnaq.de/wp/home/03-toyshop-2/01-toyshop/"));
+					"https://abdalla.bushnaq.de/wp/home/03-toyshop/01-toyshop/"));
 //			album.add(new Song(album, "01-ToyShop", new GregorianCalendar(2003, Calendar.MAY, 29), new GregorianCalendar(2006, Calendar.AUGUST, 10), "http://abdalla.bushnaq.de/index.php?id=43"));
 			// Echo of Joy 4.7.2003 - 25.8.2006
 			album.add(new Song(album, "02-Echo of Joy", Genre.INSTRUMENTAL_POP, new GregorianCalendar(2003, Calendar.APRIL, 4), new GregorianCalendar(2006, Calendar.AUGUST, 25),
-					"https://abdalla.bushnaq.de/wp/home/03-toyshop-2/02-echo-of-joy/"));
+					"https://abdalla.bushnaq.de/wp/home/03-toyshop/02-echo-of-joy/"));
 //			album.add(new Song(album, "02-Echo of Joy", new GregorianCalendar(2003, Calendar.APRIL, 4), new GregorianCalendar(2006, Calendar.AUGUST, 25), "http://abdalla.bushnaq.de/index.php?id=38"));
 			// Irish Tale 29.5.2003 - 27.8.2006
 			album.add(new Song(album, "03-Irish Tale", Genre.INSTRUMENTAL_POP, new GregorianCalendar(2003, Calendar.MAY, 29), new GregorianCalendar(2006, Calendar.AUGUST, 27),
-					"https://abdalla.bushnaq.de/wp/home/03-toyshop-2/03-irish-tale/"));
+					"https://abdalla.bushnaq.de/wp/home/03-toyshop/03-irish-tale/"));
 //			album.add(new Song(album, "03-Irish Tale", new GregorianCalendar(2003, Calendar.MAY, 29), new GregorianCalendar(2006, Calendar.AUGUST, 27), "http://abdalla.bushnaq.de/index.php?id=39"));
 			// Falling Leaves 6.7.2003 - 27.8.2006
 			album.add(new Song(album, "04-Falling Leaves", Genre.INSTRUMENTAL_POP, new GregorianCalendar(2003, Calendar.JULY, 6), new GregorianCalendar(2006, Calendar.AUGUST, 27),
-					"https://abdalla.bushnaq.de/wp/home/03-toyshop-2/04-falling-leaves/"));
+					"https://abdalla.bushnaq.de/wp/home/03-toyshop/04-falling-leaves/"));
 //			album.add(new Song(album, "04-Falling Leaves", new GregorianCalendar(2003, Calendar.JULY, 6), new GregorianCalendar(2006, Calendar.AUGUST, 27), "http://abdalla.bushnaq.de/index.php?id=40"));
 			// Gothic -.-.---- - 29.6.2003
 			album.add(new Song(album, "05-Gothic", Genre.INSTRUMENTAL_POP, new GregorianCalendar(2003, Calendar.JUNE, 29), new GregorianCalendar(2003, Calendar.JUNE, 29),
-					"https://abdalla.bushnaq.de/wp/home/03-toyshop-2/05-gothic/"));
+					"https://abdalla.bushnaq.de/wp/home/03-toyshop/05-gothic/"));
 //			album.add(new Song(album, "05-Gothic", new GregorianCalendar(2003, Calendar.JUNE, 29), new GregorianCalendar(2003, Calendar.JUNE, 29), "http://abdalla.bushnaq.de/index.php?id=44"));
 			// Construction plant 28.10.2002 - 20.8.2006
 			album.add(new Song(album, "06-Construction plant", Genre.INSTRUMENTAL_POP, new GregorianCalendar(2002, Calendar.OCTOBER, 28), new GregorianCalendar(2006, Calendar.AUGUST, 20),
-					"https://abdalla.bushnaq.de/wp/home/03-toyshop-2/06-construction-plant/"));
+					"https://abdalla.bushnaq.de/wp/home/03-toyshop/06-construction-plant/"));
 //			album.add(new Song(album, "06-Construction plant", new GregorianCalendar(2002, Calendar.OCTOBER, 28), new GregorianCalendar(2006, Calendar.AUGUST, 20), "http://abdalla.bushnaq.de/index.php?id=45"));
 			// Electronic Church 27.2.2002 - 22.7.2002
 			album.add(new Song(album, "07-Electronic Church", Genre.INSTRUMENTAL_POP, new GregorianCalendar(2002, Calendar.FEBRUARY, 27), new GregorianCalendar(2002, Calendar.JULY, 22),
-					"https://abdalla.bushnaq.de/wp/home/03-toyshop-2/07-electronic-church/"));
+					"https://abdalla.bushnaq.de/wp/home/03-toyshop/07-electronic-church/"));
 //			album.add(new Song(album, "07-Electronic Church", new GregorianCalendar(2002, Calendar.FEBRUARY, 27), new GregorianCalendar(2002, Calendar.JULY, 22), "http://abdalla.bushnaq.de/index.php?id=41"));
 			// Caroline 22.4.2002 - 20.8.2006
 			album.add(new Song(album, "08-Caroline", Genre.INSTRUMENTAL_POP, new GregorianCalendar(2002, Calendar.APRIL, 22), new GregorianCalendar(2006, Calendar.AUGUST, 20),
-					"https://abdalla.bushnaq.de/wp/home/03-toyshop-2/08-caroline/"));
+					"https://abdalla.bushnaq.de/wp/home/03-toyshop/08-caroline/"));
 //			album.add(new Song(album, "08-Caroline", new GregorianCalendar(2002, Calendar.APRIL, 22), new GregorianCalendar(2006, Calendar.AUGUST, 20), "http://abdalla.bushnaq.de/index.php?id=46"));
 			// Rain on a Japanese Lake 19.4.2003 - 15.8.2003
 			album.add(new Song(album, "09-Rain on a Japanese Lake", Genre.INSTRUMENTAL_POP, new GregorianCalendar(2003, Calendar.APRIL, 19), new GregorianCalendar(2003, Calendar.AUGUST, 15),
-					"https://abdalla.bushnaq.de/wp/home/03-toyshop-2/09-rain-on-a-japanese-lake/"));
+					"https://abdalla.bushnaq.de/wp/home/03-toyshop/09-rain-on-a-japanese-lake/"));
 //			album.add(new Song(album, "09-Rain on a Japanese Lake", new GregorianCalendar(2003, Calendar.APRIL, 19), new GregorianCalendar(2003, Calendar.AUGUST, 15), "http://abdalla.bushnaq.de/index.php?id=42"));
 		}
 		{
