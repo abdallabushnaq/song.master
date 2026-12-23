@@ -1,6 +1,7 @@
 package de.bushnaq.abdalla.song.master;
 
 import java.io.File;
+import java.text.SimpleDateFormat;
 import java.util.Calendar;
 import java.util.GregorianCalendar;
 
@@ -69,16 +70,20 @@ public class Mp4 {
 			}
 			song.logMessage("assign metatags to mp4 file");
 			{
-				String[] command = { "ffmpeg", "-y", "-i", mp4FileName, "-c", "copy", //
-						"-map_metadata", "-1", // remove all metadata
-						"-metadata", "title=" + song.name, //
-						"-metadata", "artist=" + artist, //
-						"-metadata", "album_artist=" + albumArtist, //
-						"-metadata", "composer=" + composer, //
-						"-metadata", "album=" + song.album.getName(), //
-						"-metadata", "year=\"" + releaseDate.get(Calendar.YEAR) + "\"", //
-						"-metadata", "track=" + song.track, //
-						"-metadata", "genre=" + song.genre, //
+				String				pattern				= "yyyy-MM-dd";
+				SimpleDateFormat	simpleDateFormat	= new SimpleDateFormat(pattern);
+				String				date				= simpleDateFormat.format(releaseDate.getTime());
+
+				String[]			command				= { "ffmpeg", "-y", "-i", mp4FileName, "-c", "copy",	//
+						"-map_metadata", "-1",																	// remove all metadata
+						"-metadata", "title=" + song.name,														//
+						"-metadata", "artist=" + artist,														//
+						"-metadata", "album_artist=" + albumArtist,												//
+						"-metadata", "composer=" + composer,													//
+						"-metadata", "album=" + song.album.getName(),											//
+						"-metadata", "date=\"" + date + "\"",													//
+						"-metadata", "track=" + song.track,														//
+						"-metadata", "genre=" + song.genre,														//
 						temp2Mp4FileName };
 				CommandExecuter.execute(command);
 				Utils.copyFile(temp2Mp4FileName, mp4FileName);
