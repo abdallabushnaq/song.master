@@ -44,7 +44,7 @@ public class AlbumList extends ArrayList<Album> {
 					"https://abdalla.bushnaq.de/wp/home/12-vox-machina/01-hold-my-hand-in-silence/"));
 			album.add(new Song(album, "02-The soul door", Genre.POP, new GregorianCalendar(2022, Calendar.NOVEMBER, 27), new GregorianCalendar(2022, Calendar.DECEMBER, 19),
 					"https://abdalla.bushnaq.de/wp/home/12-vox-machina/02-the-soul-door-2/"));
-			album.add(new Song(album, "03-I shut down", Genre.POP, new GregorianCalendar(2022, Calendar.NOVEMBER, 23), new GregorianCalendar(2023, Calendar.DECEMBER, 17),
+			album.add(new Song(album, "03-I shut down", Genre.POP, new GregorianCalendar(2022, Calendar.NOVEMBER, 23), new GregorianCalendar(2023, Calendar.DECEMBER, 23),
 					"https://abdalla.bushnaq.de/wp/home/12-vox-machina/03-i-shut-down/"));
 			album.add(new Song(album, "04-it was love", Genre.POP, new GregorianCalendar(2022, Calendar.NOVEMBER, 4), new GregorianCalendar(2023, Calendar.JANUARY, 1),
 					"https://abdalla.bushnaq.de/wp/home/12-vox-machina/04-it-was-love/"));
@@ -69,7 +69,7 @@ public class AlbumList extends ArrayList<Album> {
 					"https://abdalla.bushnaq.de/wp/home/11-pandemus/05-liberi-ludunt-bellum/"));
 			album.add(new Song(album, "06-snow at christmas", Genre.CLASSICAL, new GregorianCalendar(2021, Calendar.JUNE,29 ), new GregorianCalendar(2023, Calendar.DECEMBER, 30),
 					"https://abdalla.bushnaq.de/wp/home/11-pandemus/06-snow-at-christmas/"));
-			album.add(new Song(album, "07-washing day", Genre.CLASSICAL, new GregorianCalendar(2021, Calendar.SEPTEMBER,9 ), new GregorianCalendar(2023, Calendar.DECEMBER, 30),
+			album.add(new Song(album, "07-washing day", Genre.CLASSICAL, new GregorianCalendar(2021, Calendar.NOVEMBER, 9), new GregorianCalendar(2023, Calendar.DECEMBER, 30),
 					"https://abdalla.bushnaq.de/wp/home/11-pandemus/07-washing-day/"));
 			album.add(new Song(album, "08-the day I got my first bike", Genre.CLASSICAL, new GregorianCalendar(2021, Calendar.DECEMBER, 29), new GregorianCalendar(2024, Calendar.AUGUST, 20),
 					"https://abdalla.bushnaq.de/wp/home/11-pandemus/08-the-day-i-got-my-first-bike/"));
@@ -90,7 +90,7 @@ public class AlbumList extends ArrayList<Album> {
 					"https://abdalla.bushnaq.de/wp/home/10-the-vast/04-envy/"));
 			album.add(new Song(album, "05-massive", Genre.SOUNDTRACK, new GregorianCalendar(2019, Calendar.SEPTEMBER, 2), new GregorianCalendar(2020, Calendar.FEBRUARY, 8),
 					"https://abdalla.bushnaq.de/wp/home/10-the-vast/05-massive/"));
-			album.add(new Song(album, "06-abyss", Genre.SOUNDTRACK, new GregorianCalendar(2020, Calendar.MARCH, 23), new GregorianCalendar(2020, Calendar.AUGUST, 26),
+			album.add(new Song(album, "06-abyss", Genre.SOUNDTRACK, new GregorianCalendar(2020, Calendar.MARCH, 23), new GregorianCalendar(2020, Calendar.AUGUST, 29),
 					"https://abdalla.bushnaq.de/wp/home/10-the-vast/06-abyss/"));
 		}
 		{
@@ -247,7 +247,7 @@ public class AlbumList extends ArrayList<Album> {
 //				album.add(new Song(album, "28-The complex sozial event called dance", new GregorianCalendar(2020, Calendar.AUGUST, 29), "http://abdalla.bushnaq.de/index.php?id=247"));
 				album.add(new Song(album, "29-No more a child", new GregorianCalendar(2020, Calendar.SEPTEMBER, 23), "https://abdalla.bushnaq.de/wp/home/09-shards-of-music/09-shards-of-music-2020/29-no-more-a-child/"));
 //				album.add(new Song(album, "29-No more a child", new GregorianCalendar(2020, Calendar.SEPTEMBER, 23), "http://abdalla.bushnaq.de/index.php?id=248"));
-				album.add(new Song(album, "30-This is My life", new GregorianCalendar(2020, Calendar.OCTOBER, 9), "https://abdalla.bushnaq.de/wp/home/09-shards-of-music/09-shards-of-music-2020/30-this-is-my-life/"));
+				album.add(new Song(album, "30-This is my life", new GregorianCalendar(2020, Calendar.OCTOBER, 9), "https://abdalla.bushnaq.de/wp/home/09-shards-of-music/09-shards-of-music-2020/30-this-is-my-life/"));
 //				album.add(new Song(album, "30-This is My life", new GregorianCalendar(2020, Calendar.OCTOBER, 9), "http://abdalla.bushnaq.de/index.php?id=249"));
 
 				album.add(new Song(album, "31-The wedding", new GregorianCalendar(2020, Calendar.OCTOBER, 30),
@@ -329,15 +329,15 @@ public class AlbumList extends ArrayList<Album> {
 					"https://abdalla.bushnaq.de/wp/home/07-new-world/04-precious-little-things/"));
 //			album.add(new Song(album, "04-precious little things", new GregorianCalendar(2014, Calendar.MAY, 26), new GregorianCalendar(2019, Calendar.AUGUST, 24), "http://abdalla.bushnaq.de/index.php?id=134"));
 			// The creature from the sea 2017.Apr.30 - 2017.Apr.30
-			album.add(new Song(album, "05-The creature from the sea", Genre.SOUNDTRACK, new GregorianCalendar(2016, Calendar.APRIL, 30), new GregorianCalendar(2017, Calendar.APRIL, 30),
+			album.add(new Song(album, "05-The creature from the sea", Genre.SOUNDTRACK, new GregorianCalendar(2017, Calendar.APRIL, 9), new GregorianCalendar(2017, Calendar.APRIL, 30),
 					"https://abdalla.bushnaq.de/wp/home/07-new-world/05-the-creature-from-the-sea/"));
 //			album.add(new Song(album, "05-The creature from the sea", new GregorianCalendar(2016, Calendar.APRIL, 30), new GregorianCalendar(2017, Calendar.APRIL, 30), "http://abdalla.bushnaq.de/index.php?id=135"));
 			// Don't play in the wood 2017.Apr.30 - 2017.Apr.30
-			album.add(new Song(album, "06-Don't play in the woods", Genre.SOUNDTRACK, new GregorianCalendar(2016, Calendar.APRIL, 30), new GregorianCalendar(2017, Calendar.APRIL, 30),
+			album.add(new Song(album, "06-Don't play in the woods", Genre.SOUNDTRACK, new GregorianCalendar(2017, Calendar.APRIL, 30), new GregorianCalendar(2017, Calendar.APRIL, 30),
 					"https://abdalla.bushnaq.de/wp/home/07-new-world/06-dont-play-in-the-woods/"));
 //			album.add(new Song(album, "06-Don't play in the woods", new GregorianCalendar(2016, Calendar.APRIL, 30), new GregorianCalendar(2017, Calendar.APRIL, 30), "http://abdalla.bushnaq.de/index.php?id=136"));
 			// Defying the gods 2015.Dec.19 - 2017.May.07
-			album.add(new Song(album, "07-Defying the gods", Genre.SOUNDTRACK, new GregorianCalendar(2015, Calendar.DECEMBER, 19), new GregorianCalendar(2017, Calendar.MARCH, 7),
+			album.add(new Song(album, "07-Defying the gods", Genre.SOUNDTRACK, new GregorianCalendar(2015, Calendar.DECEMBER, 19), new GregorianCalendar(2017, Calendar.MAY, 7),
 					"https://abdalla.bushnaq.de/wp/home/07-new-world/07-defying-the-gods/"));
 //			album.add(new Song(album, "07-Defying the gods", new GregorianCalendar(2015, Calendar.DECEMBER, 19), new GregorianCalendar(2017, Calendar.MARCH, 7), "http://abdalla.bushnaq.de/index.php?id=137"));
 		}
@@ -377,7 +377,7 @@ public class AlbumList extends ArrayList<Album> {
 			album.add(new Song(album, "01-Humans", Genre.POP, new GregorianCalendar(2008, Calendar.OCTOBER, 15), new GregorianCalendar(2012, Calendar.JUNE, 3), "https://abdalla.bushnaq.de/wp/home/05-humans/01-humans/"));
 //			album.add(new Song(album, "01-Humans", new GregorianCalendar(2008, Calendar.OCTOBER, 15), new GregorianCalendar(2012, Calendar.JUNE, 3), "http://abdalla.bushnaq.de/index.php?id=37"));
 			// Burst like bubbles 2012.May.07 - 2012.Jun.03
-			album.add(new Song(album, "02-Burst like bubbles", Genre.POP, new GregorianCalendar(2012, Calendar.MARCH, 7), new GregorianCalendar(2012, Calendar.JUNE, 3),
+			album.add(new Song(album, "02-Burst like bubbles", Genre.POP, new GregorianCalendar(2012, Calendar.MAY, 7), new GregorianCalendar(2012, Calendar.JUNE, 3),
 					"https://abdalla.bushnaq.de/wp/home/05-humans/02-burst-like-bubbles/"));
 //			album.add(new Song(album, "02-Burst like bubbles", new GregorianCalendar(2012, Calendar.MARCH, 7), new GregorianCalendar(2012, Calendar.JUNE, 3), "http://abdalla.bushnaq.de/index.php?id=83"));
 			// I wish I was
